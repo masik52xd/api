@@ -6,7 +6,7 @@
       "title": "Havoc Rebirth: Launcher in beta",
       "body": "New launcher, modes Vanilla / Auto + Mods and downloading MelonLoader in оne click.",
       "date": "2026-11-14",
-      "pinned": true,
+      "pinned": false,
       "link": "https://mwkdev.pp.ua/api"
     },
     {
@@ -15,7 +15,7 @@
       "title": "Havoc Rebirth: Launcher update!",
       "body": "New pages 'Melonloader' and 'Maps' ('Maps' - only working with MapLoader Mod). Install maps and customize your game in оne click.",
       "date": "2026-12-13",
-      "pinned": false,
+      "pinned": true,
       "link": "https://mwkdev.pp.ua/api"
     }
   ]
