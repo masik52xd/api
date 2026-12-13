@@ -8,6 +8,15 @@
       "date": "2026-11-14",
       "pinned": true,
       "link": "https://mwkdev.pp.ua/api"
+    },
+    {
+      "id": "2026-12-13-rebirth",
+      "tag": "update",
+      "title": "Havoc Rebirth: Launcher update!",
+      "body": "New pages 'Melonloader' and 'Maps' ('Maps' - only working with MapLoader Mod). Install maps and customize your game in оne click.",
+      "date": "2026-12-13",
+      "pinned": false,
+      "link": "https://mwkdev.pp.ua/api"
     }
   ]
 }
