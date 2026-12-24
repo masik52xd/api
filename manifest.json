@@ -22,65 +22,24 @@
   },
   "mods": [
     {
-      "id": "obj-map-loader",
-      "name": "MakeIt Maploader",
-      "version": "5.1.1",
-      "author": "MakeIt Squad",
-      "description": "Maploader, changes official map to custom. Uses .obj",
-      "file_name": "MakeIt Maploader.dll",
-      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/MakeIt.Maploader.dll",
-      "sha256": "409C9AF9759250C73DE514F261BC53B219532C5C210C0DE483BDA15A492B14C4"
-    },
-    {
-      "id": "makeit-skinchanger",
-      "name": "MakeIt Skinchanger",
-      "version": "3.8.1",
-      "author": "MakeIt Squad",
-      "description": "Changes skins. Using official skins, or custom models (.obj)/textures (.png/.jpg)",
-      "file_name": "MakeIt Skinchanger.dll",
-      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/MakeIt.Skinchanger.dll",
-      "sha256": "356FD4F770B16772E5FBFFFA2EDC5FC267D18DE85D3ADAEBA81D6815D54F24A9"
-    },
-    {
-      "id": "makeit-base",
-      "name": "Havoc Base Improvements Pack",
-      "version": "1.3.0",
-      "author": "MakeIt Squad",
-      "description": "Adds improvements and new features! Viewmodel, FOV, Graffiti, StatTrak.",
-      "file_name": "MakeIt Base.dll",
-      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/MakeIt.Base.dll",
-      "sha256": "4BA3A481292B1CD768ADDFABE176BE06D39FB7B22F3B667801FC5D1D248FB129"
-    },
-    {
-      "id": "eyg-ac",
-      "name": "EyeOnGame Anti-Cheat",
-      "version": "0.1.0",
-      "author": "MakeIt Squad",
-      "description": "Anti-cheat service for Havoc.",
-      "file_name": "EyeOnGame Anticheat.dll",
-      "access": "closed_beta",
-      "download_url": "",
-      "sha256": "8C2DC07FB46195206AA75E53EFE94DD10B316BBBFD5503A4CF0055FF95B70558"
-    },
-    {
-      "id": "HDE",
-      "name": "Havoc Demo Engine",
+      "id": "makeit-aio",
+      "name": "Havoc All In One Pack",
       "version": "1.0.0",
       "author": "MakeIt Squad",
-      "description": "Demo engine for Havoc. Uses .hdem files to play",
-      "file_name": "HDemo.dll",
-      "access": "closed_beta",
-      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/HDemo.dll",
-      "sha256": "FBE26FA9BCC2D29E36DCFD8BF66B95DF274ACEEAA50BA163A76BDDD1F654FDD1"
+      "description": "Adds improvements and new features, now combined into one single .dll! Viewmodel, FOV, Graffiti, StatTrak, Skinchanger, Demo engine, Damage log.",
+      "file_name": "AIO Pack.dll",
+      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/AIO.Pack.dll",
+      "sha256": "4F51A9936CE0C48066A0F1CC6588E3D4E09C4F9B23B7A2ABADB561EA73349FBD"
     },
     {
-      "id": "admins",
-      "name": "Havoc Admins Tools",
+      "id": "eog-ac",
+      "name": "MakeIt Guard Anti-Cheat",
       "version": "1.1.0",
-      "file_name": "AdminTools.dll",
-      "access": "admin",
-      "download_url": "",
-      "sha256": "519635E847758126B15A5474663DC5705BDF95D80880CE3B543E829D035A40CE"
+      "author": "MakeIt Squad",
+      "description": "Anti-cheat service for Havoc.",
+      "file_name": "EOG2.dll",
+      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/EOG2.dll",
+      "sha256": "B47C1247C02A5C3F365124CEA3EDEE45402BD670D1ACF5D0AA17F64F020C8577"
     }
   ]
 }
