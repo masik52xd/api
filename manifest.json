@@ -9,10 +9,10 @@
     "1056138399624470578"
   ],
   "launcher": {
-  "version": "0.2.1-beta",
-  "download_url": "https://github.com/masik52xd/api/releases/download/hrl/HavocLauncher-Setup-0.2.1-beta.exe",
-  "sha256": "f2342ff6342f662a4903aa17fa7651904d5020ffa19989d5bf304aa7e79ee9d0",
-  "changelog": "..."
+    "version": "0.2.1-beta",
+    "download_url": "https://github.com/masik52xd/api/releases/download/hrl/HavocLauncher-Setup-0.2.1-beta.exe",
+    "sha256": "f2342ff6342f662a4903aa17fa7651904d5020ffa19989d5bf304aa7e79ee9d0",
+    "changelog": "..."
   },
   "modloader": {
     "name": "MelonLoader",
@@ -40,6 +40,35 @@
       "file_name": "EOG2.dll",
       "download_url": "https://github.com/masik52xd/api/releases/download/hrl/EOGAC.dll",
       "sha256": "9F6A58EF760CCD0B8370F543B1374351886DCB367FE1B41664BE127CA7788A5D"
+    }
+  ],
+  "maps": [
+    {
+      "id": "mirage",
+      "name": "De_Mirage",
+      "version": "1.0.0",
+      "description": "Port from CSGO 2018",
+      "author": "Ported by MakeIt Squad",
+      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/de_mirage.zip",
+      "size": 39000000
+    },
+    {
+      "id": "cache",
+      "name": "De_Cache",
+      "version": "1.0.0",
+      "description": "Port from CSGO 2018",
+      "author": "Ported by MakeIt Squad",
+      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/de_cache.zip",
+      "size": 54000000
+    },
+    {
+      "id": "vertigo",
+      "name": "De_Vertigo",
+      "version": "1.0.0",
+      "description": "Port from CSGO 2018",
+      "author": "Ported by MakeIt Squad",
+      "download_url": "https://github.com/masik52xd/api/releases/download/hrl/de_vertigo.zip",
+      "size": 30000000
     }
   ]
 }
