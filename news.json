@@ -19,12 +19,21 @@
       "link": "https://mwkdev.pp.ua/api"
     },
     {
+      "id": "2026-12-31-rebirth",
+      "tag": "update",
+      "title": "Havoc Rebirth: Launcher update!",
+      "body": "Updated page 'Maps'. Install official maps in оne click.",
+      "date": "2026-12-31",
+      "pinned": true,
+      "link": "https://mwkdev.pp.ua/api"
+    },
+    {
       "id": "2026-12-24-rebirth",
       "tag": "update",
       "title": "Havoc Rebirth: Launcher update!",
       "body": "New launcher UI, Easy and slim.",
       "date": "2026-12-24",
-      "pinned": true,
+      "pinned": false,
       "link": "https://mwkdev.pp.ua/api"
     }
   ]
