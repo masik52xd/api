@@ -26,7 +26,7 @@
       "name": "Havoc All In One Pack",
       "version": "1.1.0",
       "author": "MakeIt Squad",
-      "description": "Adds improvements and new features, now combined into one single .dll! Viewmodel, FOV, Graffiti, StatTrak, Skinchanger, Demo engine, Damage log.",
+      "description": "Adds improvements and new features, now combined into one single .dll! Viewmodel, FOV, Graffiti, StatTrak, Skinchanger, Demo engine, Damage log. (Use key - Insert)",
       "file_name": "AIO Pack.dll",
       "download_url": "https://github.com/masik52xd/api/releases/download/hrl/AIO.Pack.dll",
       "sha256": "7091E9F70591D9B84A7345CD450DBFAEB96103825076F6DACBFCAC55B23A9C14"
@@ -36,10 +36,10 @@
       "name": "MakeIt Guard Anti-Cheat",
       "version": "1.1.0",
       "author": "MakeIt Squad",
-      "description": "Anti-cheat service for Havoc.",
-      "file_name": "EOG2.dll",
+      "description": "Anti-cheat service for Havoc. (Use key - F10)",
+      "file_name": "EOGAC.dll",
       "download_url": "https://github.com/masik52xd/api/releases/download/hrl/EOGAC.dll",
-      "sha256": "9F6A58EF760CCD0B8370F543B1374351886DCB367FE1B41664BE127CA7788A5D"
+      "sha256": "2AFE94437DECBBEB26B47470C82E01FF4F784EAED28B0CE0248B2421CDFD3D8A"
     }
   ],
   "maps": [
