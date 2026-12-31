@@ -9,9 +9,9 @@
     "1056138399624470578"
   ],
   "launcher": {
-  "version": "0.2.0-beta",
-  "download_url": "https://github.com/masik52xd/api/releases/download/hrl/HavocLauncher-Setup-0.2.0-beta.exe",
-  "sha256": "63232274002D60A1D5316BA7D2ECE4FCD54032016BF3EDCC7DD15E7F03277C7B",
+  "version": "0.2.1-beta",
+  "download_url": "https://github.com/masik52xd/api/releases/download/hrl/HavocLauncher-Setup-0.2.1-beta.exe",
+  "sha256": "077FEC841A4FFD6FC08237966EFB53E62627FAE6F556826251F6B3EFBD3F4BB5",
   "changelog": "..."
   },
   "modloader": {
